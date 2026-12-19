@@ -1,0 +1,16 @@
+{
+    "name": "tonpayclick/client",
+    "description": "Small service-based PHP client for TonPay invoices and signed webhooks.",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://tonpay.click",
+    "keywords": ["ton", "tonpay", "payments", "jetton", "webhooks"],
+    "require": { "php": ">=8.1", "php-64bit": ">=8.1", "ext-curl": "*", "ext-json": "*", "ext-hash": "*" },
+    "autoload": { "psr-4": { "TonPay\\": "src/" } },
+    "scripts": {
+        "test": "@php tests/run.php",
+        "lint": "@php tests/lint.php",
+        "check": ["@composer validate --strict", "@lint", "@test"]
+    },
+    "archive": { "exclude": ["/vendor", "/composer.lock", "/dist", "/.git", "/.env", "/examples/.env", "/.gitignore"] }
+}
